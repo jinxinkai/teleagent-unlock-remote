@@ -1,0 +1,15 @@
+# Local troubleshooting backups (ACL dumps, WSUS config, old packages)
+_local-backup/
+
+# Logs and generated backups
+*.log
+*.bak
+*.bak-*
+setup-*.log
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
